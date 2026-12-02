@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --color-navy-50: #f3f6fb;
+  --color-navy-100: #e4ebf5;
+  --color-navy-200: #c8d5ea;
+  --color-navy-300: #9db4d8;
+  --color-navy-400: #6d8cc0;
+  --color-navy-500: #466ba6;
+  --color-navy-600: #335189;
+  --color-navy-700: #263f6d;
+  --color-navy-800: #182c4e;
+  --color-navy-900: #0e1f3b;
+  --color-navy-950: #081428;
+
+  --color-gold-50: #fdf8e8;
+  --color-gold-100: #faefc5;
+  --color-gold-200: #f4de8f;
+  --color-gold-300: #ecc957;
+  --color-gold-400: #e2b52f;
+  --color-gold-500: #c99a1a;
+  --color-gold-600: #a37812;
+  --color-gold-700: #7d5a10;
+}
+
+html {
+  background: var(--color-navy-50);
+  color-scheme: light;
+}
+body {
+  font-family: var(--font-sans);
+  color: var(--color-navy-900);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+::selection {
+  background: var(--color-gold-200);
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 2px;
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.35s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  .fade-up { animation: none; }
+}

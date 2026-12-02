@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3664"/><stop offset="1" stop-color="#0a1830"/></linearGradient>
+    <linearGradient id="goldB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1cf6a"/><stop offset="1" stop-color="#d4a72c"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bgB)"/>
+  <rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="3"/>
+  <!-- coluna TOTVS -->
+  <rect x="96" y="112" width="140" height="288" rx="24" fill="#e6edf8"/>
+  <rect x="120" y="146" width="92" height="16" rx="8" fill="#9db4d8"/>
+  <rect x="120" y="186" width="68" height="16" rx="8" fill="#9db4d8"/>
+  <rect x="120" y="226" width="92" height="16" rx="8" fill="#9db4d8"/>
+  <!-- coluna banco -->
+  <rect x="276" y="112" width="140" height="288" rx="24" fill="url(#goldB)"/>
+  <rect x="300" y="146" width="92" height="16" rx="8" fill="#0e1f3b" fill-opacity=".45"/>
+  <rect x="300" y="186" width="68" height="16" rx="8" fill="#0e1f3b" fill-opacity=".45"/>
+  <rect x="300" y="226" width="92" height="16" rx="8" fill="#0e1f3b" fill-opacity=".45"/>
+  <!-- selo de conferência -->
+  <circle cx="256" cy="330" r="78" fill="#0a1830"/>
+  <circle cx="256" cy="330" r="62" fill="#0e1f3b"/>
+  <circle cx="256" cy="330" r="62" fill="none" stroke="#e2b52f" stroke-width="6"/>
+  <path d="M226 332l22 22 40-46" fill="none" stroke="#f1cf6a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
